@@ -1,0 +1,33 @@
+Steps taken by the agent:
+move NORTH
+move EAST
+move EAST
+move WEST
+move SOUTH
+move EAST
+move WEST
+move SOUTH
+move EAST
+move WEST
+move SOUTH
+move EAST
+move EAST
+move WEST
+move SOUTH
+move NORTH
+move EAST
+shoot EAST
+move EAST
+move NORTH
+move SOUTH
+move EAST
+move NORTH
+dig
+move SOUTH
+move WEST
+move WEST
+move WEST
+move NORTH
+move NORTH
+move WEST
+move WEST
